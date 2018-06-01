@@ -7,3 +7,17 @@
 [3. Диаграмма классов](https://github.com/MaxCiv/LibraryArchitecture/wiki/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2)
 
 [4. Диаграммы последовательности](https://github.com/MaxCiv/LibraryArchitecture/wiki/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8)
+
+5. Слой бизнес-логики
+
+6. Слой источников данных
+
+7. Сервисный слой
+
+8. Слой представления
+
+9. Интеграция
+
+10. Тестирование
+
+11. Выводы
